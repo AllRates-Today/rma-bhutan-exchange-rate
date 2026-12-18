@@ -40,8 +40,8 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 | AUD | BTN | sell | 59.27 |
 | CAD | BTN | buy | 63.55 |
 | CAD | BTN | sell | 64 |
-| CHF | BTN | buy | 105.46 |
-| CHF | BTN | sell | 106.22 |
+| CHF | BTN | buy | 91.87 |
+| CHF | BTN | sell | 92.51 |
 | DKK | BTN | buy | 13.18 |
 | DKK | BTN | sell | 13.27 |
 | EUR | BTN | buy | 98.52 |
