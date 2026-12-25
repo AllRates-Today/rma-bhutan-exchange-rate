@@ -32,34 +32,34 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-24 by Royal Monetary Authority of Bhutan — 24 rates. Updated 2026-12-24.</summary>
+<summary>Table as text: published 2026-12-25 by Royal Monetary Authority of Bhutan — 24 rates. Updated 2026-12-25.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | BTN | buy | 60.15 |
-| AUD | BTN | sell | 60.55 |
-| CAD | BTN | buy | 64.46 |
-| CAD | BTN | sell | 64.92 |
-| CHF | BTN | buy | 106.9 |
-| CHF | BTN | sell | 107.68 |
-| DKK | BTN | buy | 13.24 |
-| DKK | BTN | sell | 13.33 |
-| EUR | BTN | buy | 98.99 |
-| EUR | BTN | sell | 99.62 |
-| GBP | BTN | buy | 118.29 |
-| GBP | BTN | sell | 119.04 |
-| HKD | BTN | buy | 11.82 |
-| HKD | BTN | sell | 11.9 |
+| AUD | BTN | buy | 60.42 |
+| AUD | BTN | sell | 60.81 |
+| CAD | BTN | buy | 64.55 |
+| CAD | BTN | sell | 65.01 |
+| CHF | BTN | buy | 107.12 |
+| CHF | BTN | sell | 107.91 |
+| DKK | BTN | buy | 13.25 |
+| DKK | BTN | sell | 13.34 |
+| EUR | BTN | buy | 99.05 |
+| EUR | BTN | sell | 99.71 |
+| GBP | BTN | buy | 118.41 |
+| GBP | BTN | sell | 119.2 |
+| HKD | BTN | buy | 11.83 |
+| HKD | BTN | sell | 11.91 |
 | JPY | BTN | buy | 0.5725 |
 | JPY | BTN | sell | 0.5765 |
-| NOK | BTN | buy | 9.3 |
-| NOK | BTN | sell | 9.37 |
-| SEK | BTN | buy | 8.81 |
-| SEK | BTN | sell | 8.87 |
-| SGD | BTN | buy | 71.17 |
-| SGD | BTN | sell | 71.7 |
-| USD | BTN | buy | 92.62 |
-| USD | BTN | sell | 93.26 |
+| NOK | BTN | buy | 9.31 |
+| NOK | BTN | sell | 9.38 |
+| SEK | BTN | buy | 8.82 |
+| SEK | BTN | sell | 8.89 |
+| SGD | BTN | buy | 71.33 |
+| SGD | BTN | sell | 71.85 |
+| USD | BTN | buy | 92.72 |
+| USD | BTN | sell | 93.36 |
 
 </details>
 
